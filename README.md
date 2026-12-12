@@ -1,1 +1,2 @@
-# my-ai-portfolio
+# Name: Vijayalakshmi Saisha S
+# Department: EEE
