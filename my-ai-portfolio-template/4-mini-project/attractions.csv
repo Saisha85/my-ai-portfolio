@@ -1,0 +1,99 @@
+place_id,city,attraction,type,entry_fee,visit_hours,open_days
+PL001,Chennai,Marina Beach,Beach,0,2.0,All days
+PL002,Chennai,Kapaleeshwarar Temple,Temple,0,1.5,All days
+PL003,Chennai,Fort St. George Museum,Museum,15,2.0,Tue–Sun
+PL004,Chennai,Guindy National Park,Park,20,2.5,Tue–Sun
+PL005,Chennai,Government Museum,Museum,15,2.5,Tue–Sun
+PL006,Chennai,Elliot's Beach,Beach,0,1.5,All days
+PL007,Chennai,Arignar Anna Zoological Park,Zoo,100,4.0,Tue–Sun
+PL008,Chennai,Birla Planetarium,Science Centre,30,1.5,Tue–Sun
+PL009,Mahabalipuram,Shore Temple,Temple,40,1.5,All days
+PL010,Mahabalipuram,Pancha Rathas,Monument,40,1.5,All days
+PL011,Mahabalipuram,Arjuna's Penance,Monument,0,1.0,All days
+PL012,Mahabalipuram,Mahabalipuram Beach,Beach,0,2.0,All days
+PL013,Kanchipuram,Kamakshi Amman Temple,Temple,0,1.5,All days
+PL014,Kanchipuram,Ekambareswarar Temple,Temple,0,1.5,All days
+PL015,Kanchipuram,Kailasanathar Temple,Temple,10,1.0,All days
+PL016,Vellore,Vellore Fort,Fort,25,2.0,All days
+PL017,Vellore,Jalakandeswarar Temple,Temple,0,1.0,All days
+PL018,Tiruvannamalai,Arunachaleswarar Temple,Temple,0,2.0,All days
+PL019,Tiruchirappalli,Rockfort Temple,Temple,20,1.5,All days
+PL020,Tiruchirappalli,Sri Ranganathaswamy Temple,Temple,0,2.0,All days
+PL021,Thanjavur,Brihadeeswarar Temple,Temple,0,2.0,All days
+PL022,Thanjavur,Thanjavur Palace,Palace,50,2.0,Tue–Sun
+PL023,Madurai,Meenakshi Amman Temple,Temple,0,2.0,All days
+PL024,Madurai,Gandhi Memorial Museum,Museum,0,1.5,Tue–Sun
+PL025,Rameswaram,Ramanathaswamy Temple,Temple,0,2.0,All days
+PL026,Rameswaram,Dhanushkodi Beach,Beach,0,2.5,All days
+PL027,Kanyakumari,Vivekananda Rock Memorial,Monument,50,2.0,All days
+PL028,Kanyakumari,Thiruvalluvar Statue,Monument,0,1.0,All days
+PL029,Kanyakumari,Kanyakumari Beach,Beach,0,1.5,All days
+PL030,Ooty,Government Botanical Garden,Garden,50,2.0,All days
+PL031,Ooty,Ooty Lake,Lake,15,2.0,All days
+PL032,Ooty,Doddabetta Peak,Viewpoint,10,1.5,All days
+PL033,Coonoor,Sim's Park,Park,30,2.0,All days
+PL034,Kodaikanal,Kodaikanal Lake,Lake,0,2.0,All days
+PL035,Kodaikanal,Bryant Park,Park,30,1.5,All days
+PL036,Kodaikanal,Coaker's Walk,Viewpoint,10,1.0,All days
+PL037,Yercaud,Yercaud Lake,Lake,0,1.5,All days
+PL038,Yercaud,Anna Park,Park,15,1.0,All days
+PL039,Coimbatore,Marudhamalai Temple,Temple,0,1.5,All days
+PL040,Coimbatore,VOC Park and Zoo,Park,20,2.0,Tue–Sun
+PL041,Coimbatore,Gedee Car Museum,Museum,100,1.5,Tue–Sun
+PL042,Hyderabad,Charminar,Monument,25,1.5,All days
+PL043,Hyderabad,Golconda Fort,Fort,25,2.5,All days
+PL044,Hyderabad,Salar Jung Museum,Museum,50,2.5,Tue–Sun
+PL045,Hyderabad,Hussain Sagar Lake,Lake,0,1.5,All days
+PL046,Bengaluru,Lalbagh Botanical Garden,Garden,50,2.0,All days
+PL047,Bengaluru,Cubbon Park,Park,0,2.0,All days
+PL048,Bengaluru,Bangalore Palace,Palace,240,2.0,All days
+PL049,Bengaluru,Visvesvaraya Industrial Museum,Museum,85,2.0,Tue–Sun
+PL050,Mysuru,Mysore Palace,Palace,100,2.0,All days
+PL051,Mysuru,Chamundi Hill Temple,Temple,0,1.5,All days
+PL052,Mysuru,Brindavan Gardens,Garden,30,2.0,All days
+PL053,Kochi,Fort Kochi Beach,Beach,0,1.5,All days
+PL054,Kochi,Mattancherry Palace,Palace,5,1.5,Fri–Wed
+PL055,Kochi,Kerala Folklore Museum,Museum,100,2.0,All days
+PL056,Alappuzha,Alappuzha Beach,Beach,0,2.0,All days
+PL057,Alappuzha,Vembanad Lake,Lake,0,2.5,All days
+PL058,Munnar,Eravikulam National Park,Park,200,3.0,Tue–Sun
+PL059,Munnar,Mattupetty Dam,Dam,10,1.5,All days
+PL060,Munnar,Tea Museum,Museum,125,1.5,Tue–Sun
+PL061,Thiruvananthapuram,Napier Museum,Museum,20,1.5,Tue–Sun
+PL062,Thiruvananthapuram,Kovalam Beach,Beach,0,2.0,All days
+PL063,Thiruvananthapuram,Padmanabhaswamy Temple,Temple,0,1.5,All days
+PL064,Mumbai,Gateway of India,Monument,0,1.0,All days
+PL065,Mumbai,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Museum,150,2.5,Tue–Sun
+PL066,Mumbai,Sanjay Gandhi National Park,Park,85,3.0,Tue–Sun
+PL067,Mumbai,Juhu Beach,Beach,0,1.5,All days
+PL068,Pune,Aga Khan Palace,Palace,25,2.0,All days
+PL069,Pune,Shaniwar Wada,Fort,25,1.5,Tue–Sun
+PL070,Pune,Raja Dinkar Kelkar Museum,Museum,100,2.0,Tue–Sun
+PL071,Jaipur,Hawa Mahal,Palace,50,1.5,All days
+PL072,Jaipur,Amber Fort,Fort,100,2.5,All days
+PL073,Jaipur,City Palace,Palace,200,2.5,All days
+PL074,Jaipur,Jantar Mantar,Monument,50,1.5,All days
+PL075,Agra,Taj Mahal,Monument,50,3.0,Sat–Thu
+PL076,Agra,Agra Fort,Fort,50,2.0,All days
+PL077,Delhi,Red Fort,Fort,35,2.5,Tue–Sun
+PL078,Delhi,Qutub Minar,Monument,35,2.0,All days
+PL079,Delhi,Humayun's Tomb,Monument,35,2.0,All days
+PL080,Delhi,National Museum,Museum,20,2.5,Tue–Sun
+PL081,Amritsar,Golden Temple,Temple,0,2.0,All days
+PL082,Amritsar,Jallianwala Bagh,Memorial,0,1.0,All days
+PL083,Varanasi,Kashi Vishwanath Temple,Temple,0,1.5,All days
+PL084,Varanasi,Assi Ghat,Ghat,0,1.5,All days
+PL085,Kolkata,Victoria Memorial,Museum,30,2.0,Tue–Sun
+PL086,Kolkata,Indian Museum,Museum,50,2.5,Tue–Sun
+PL087,Kolkata,Howrah Bridge,Monument,0,1.0,All days
+PL088,Bhubaneswar,Lingaraj Temple,Temple,0,1.5,All days
+PL089,Bhubaneswar,Udayagiri and Khandagiri Caves,Cave,25,2.0,All days
+PL090,Puri,Jagannath Temple,Temple,0,2.0,All days
+PL091,Puri,Puri Beach,Beach,0,2.0,All days
+PL092,Udaipur,City Palace,Palace,300,3.0,All days
+PL093,Udaipur,Lake Pichola,Lake,0,2.0,All days
+PL094,Srinagar,Dal Lake,Lake,0,2.0,All days
+PL095,Srinagar,Mughal Gardens,Garden,24,2.0,All days
+PL096,Goa,Baga Beach,Beach,0,2.0,All days
+PL097,Goa,Aguada Fort,Fort,0,1.5,All days
+PL098,Goa,Dudhsagar Falls,Waterfall,400,4.0,All days
