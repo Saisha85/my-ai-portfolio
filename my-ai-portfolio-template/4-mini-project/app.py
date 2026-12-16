@@ -17,7 +17,7 @@ REQUIRED_COLUMNS = {
     "visit_hours",
     "open_days",
 }
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 
 def load_csv(uploaded_file: Any) -> tuple[pd.DataFrame | None, str | None]:
